@@ -1,0 +1,1 @@
+Efforts at Marian Scientific are brief, focused, and glorify God.
