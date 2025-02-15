@@ -1,0 +1,1 @@
+Work early, efficiently, and not when tired.
