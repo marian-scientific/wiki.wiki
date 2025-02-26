@@ -14,4 +14,4 @@ Here is a list of all active Marian Protocols (MP):
 
 [[MP06 - Project ID Conventions|MP06-‐-Project-ID-Conventions]]
 
-[[MP07 - Self-Sourcing|MP07-‐-Self-Sourcing]
+[[MP07 - Self-Sourcing|MP07-‐-Self-Sourcing]]
