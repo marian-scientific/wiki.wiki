@@ -1,0 +1,1 @@
+If a component can be affordably produced in-house with less than a 2-week delay relative to the purchased version of that component, it should be. Such a delay should be built into all schedule estimates.
