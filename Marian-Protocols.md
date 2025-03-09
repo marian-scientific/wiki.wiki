@@ -16,4 +16,4 @@ Here is a list of all active Marian Protocols (MP):
 
 [[MP07 - Vertical Integration|MP07-‐-Vertical-Integration]]
 
-[[MP08 - Eye Safety|MP08---Eye-Safety]]
+[[MP08 - Eye Safety|MP08-‐-Eye-Safety]]
