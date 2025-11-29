@@ -13,7 +13,7 @@ Digit 1 - class, the project applicability.
 
 Digit 2 - category, the project type.
 
-| Value         | Class                   |
+| Value         | Category                |
 | ------------- | ----------------------  |
 | 0             | Internal Infrastructure |
 | 1             | Hand Tool               |
