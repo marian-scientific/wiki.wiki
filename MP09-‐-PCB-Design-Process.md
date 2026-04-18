@@ -99,10 +99,15 @@ Here Are Commonly Used Footprints for convenience:
 
 Capacitors:
 	Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder
+
 	Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder
+
 	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+
 	Capacitor_THT:CP_Radial_D13.0mm_P5.00mm
+
 	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
+
 
 
 
@@ -112,6 +117,7 @@ Resistors:
 
 LEDs:
 	LED_THT:LED_D5.0mm
+
 	LED_SMD:LED_1206_3216Metric_PAD1.42x1.75mm_HandSolder
 
 Diodes:
