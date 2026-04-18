@@ -93,3 +93,55 @@ There’s a vertical bar on the right side that lies before the ‘Appearance’
 On the front copper layer (or the back layer) the designer is not allowed to cross the traces. In a situation where the real estate of the board can’t accommodate more traces on the front copper, then the designer should use the back copper layer. 
 
 Sometimes it’s required to transition from the front copper layer to the rear layer. In such circumstances, you need to connect a front trace and a rear trace with a via. Place your initial trace (front or back), then the sixth icon from the top on the vertical bar should be the via option. Alternatively you can use the short cut: ctrl+shift+X. Place your via, then switch to the other layer and proceed with the connection.
+
+
+Here Are Commonly Used Footprints for convenience:
+
+Capacitors:
+	Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder
+	Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder
+	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+	Capacitor_THT:CP_Radial_D13.0mm_P5.00mm
+	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
+
+
+
+
+Resistors:
+	Resistor_THT:R_Axial_DINO207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+
+LEDs:
+	LED_THT:LED_D5.0mm
+	LED_SMD:LED_1206_3216Metric_PAD1.42x1.75mm_HandSolder
+
+Diodes:
+	Diode_THT:D_DO-15_P12.70mm_Horizontal
+
+Connectors:
+	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+
+Screw Terminal:
+	TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal
+
+7400 series:
+	Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket (this is for 74LS00)
+MAX7219:
+	Package_DIP:CERDIP-24_W7.62mm_SideBrazed_LongPads_Socket
+
+Seven Segment Displays: Display_7Segment
+	Display_7Segment:7SegmentLED_LTS6760_LTS6780
+
+Power Transistors: (2SD1047)
+	Package_TO_SOT_THT:TO-3PB-3_Vertical
+
+Voltage Regulator: (L7805)
+	Package_TO_SOT_THT:TO-218-3_Vertical
+
+Barrel Jack:
+	Connector_BarrelJack:BarrelJAck_Horizontal
+
+USBC Plug USB2.0: (USB_C_Plug_USB2.0)
+	Connector_USB:USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal
+
+CH224K:
+	Package_SO:SSOP-10-1EP_3.9x4.9mm_P1mm_EP2.1x3.3mm
